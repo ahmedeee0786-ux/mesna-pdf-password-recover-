@@ -1,0 +1,4 @@
+Flask
+pikepdf
+Werkzeug
+gunicorn
